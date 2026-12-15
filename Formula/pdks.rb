@@ -1,23 +1,23 @@
 class Pdks < Formula
   desc "The Polydeukes covenant judge: covenant check, init, explain and docs, with pdks-<name> executables on PATH run as pdks <name>."
   homepage "https://github.com/huskyhoochu/polydeukes"
-  version "0.26.0"
+  version "0.28.2"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/huskyhoochu/polydeukes/releases/download/v0.26.0/pdks-aarch64-apple-darwin-v0.26.0.tar.gz"
-    sha256 "fdd89974178a65d29899257240279e466478c7a647ef620ab6487e7fd2fd18fa"
+    url "https://github.com/huskyhoochu/polydeukes/releases/download/v0.28.2/pdks-aarch64-apple-darwin-v0.28.2.tar.gz"
+    sha256 "a0abd6a3253d969eea0866d54ea05957d6be6a4a3641aac9cd2e1a180ca8c9ca"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/huskyhoochu/polydeukes/releases/download/v0.26.0/pdks-x86_64-unknown-linux-musl-v0.26.0.tar.gz"
-      sha256 "403cac4e6118bbcb9cb4323a91daa24d7e9e6167fb13efc0ffd7fdf8ca1e5f7b"
+      url "https://github.com/huskyhoochu/polydeukes/releases/download/v0.28.2/pdks-x86_64-unknown-linux-musl-v0.28.2.tar.gz"
+      sha256 "f653ce45d5b25561e437f0dcd06b6781bcbb056d3d7580fe6ee96cf78e3357ef"
     end
     on_arm do
-      url "https://github.com/huskyhoochu/polydeukes/releases/download/v0.26.0/pdks-aarch64-unknown-linux-musl-v0.26.0.tar.gz"
-      sha256 "27b8d5ca812ee45fe6ca453c9f075e7c2e21c61160f47e0cb02273b9be381f49"
+      url "https://github.com/huskyhoochu/polydeukes/releases/download/v0.28.2/pdks-aarch64-unknown-linux-musl-v0.28.2.tar.gz"
+      sha256 "d6b15d79354b178730a039cb89c7445a0a9d2db7249b683e359ab77e00ce0cb4"
     end
   end
 
