@@ -1,25 +1,25 @@
 class PdksCodex < Formula
   desc "The Polydeukes host adapter that connects Codex to the pdks covenant judge."
   homepage "https://github.com/huskyhoochu/polydeukes"
-  version "0.28.2"
+  version "0.29.0"
   license "MIT"
 
   depends_on "huskyhoochu/polydeukes/pdks"
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/huskyhoochu/polydeukes/releases/download/v0.28.2/pdks-codex-aarch64-apple-darwin-v0.28.2.tar.gz"
-    sha256 "139bb92e6de22d5f548fd9a54062aed1ed67dc0497676cd8058db33581a09b9e"
+    url "https://github.com/huskyhoochu/polydeukes/releases/download/v0.29.0/pdks-codex-aarch64-apple-darwin-v0.29.0.tar.gz"
+    sha256 "ca670479efed9c02031fd64e573c58e4270db0f97705b5528392707a48d5c53b"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/huskyhoochu/polydeukes/releases/download/v0.28.2/pdks-codex-x86_64-unknown-linux-musl-v0.28.2.tar.gz"
-      sha256 "9217f4ec8cf669b7f9f9f1509d98c988f889754c7b62215d6a5a4e85be657962"
+      url "https://github.com/huskyhoochu/polydeukes/releases/download/v0.29.0/pdks-codex-x86_64-unknown-linux-musl-v0.29.0.tar.gz"
+      sha256 "81fd39bfb3a83c5ba17dae34e309736d1caa686953dcd1c5418b6aaf760f1bfb"
     end
     on_arm do
-      url "https://github.com/huskyhoochu/polydeukes/releases/download/v0.28.2/pdks-codex-aarch64-unknown-linux-musl-v0.28.2.tar.gz"
-      sha256 "f5a373badbfb064d3da695d9ac16b9016922e0c2b125245f735619ad54a092c8"
+      url "https://github.com/huskyhoochu/polydeukes/releases/download/v0.29.0/pdks-codex-aarch64-unknown-linux-musl-v0.29.0.tar.gz"
+      sha256 "f7c949c62fe3fa76d34089b669b0cf54f5c7a13c6234b1b9a5a4c0abfe22e6cc"
     end
   end
 
