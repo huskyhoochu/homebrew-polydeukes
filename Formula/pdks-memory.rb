@@ -1,25 +1,25 @@
 class PdksMemory < Formula
   desc "The Polydeukes memory extension, run as pdks memory: answers from the markdown files on every run and keeps no index file."
   homepage "https://github.com/huskyhoochu/polydeukes"
-  version "0.32.0"
+  version "0.32.2"
   license all_of: ["MIT", "CC-BY-SA-4.0"]
 
   depends_on "huskyhoochu/polydeukes/pdks"
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/huskyhoochu/polydeukes/releases/download/v0.32.0/pdks-memory-aarch64-apple-darwin-v0.32.0.tar.gz"
-    sha256 "bfb724a36f596981a942ca2e1f0345e236ddda2a7a7558e3f8e7e7b571aeb223"
+    url "https://github.com/huskyhoochu/polydeukes/releases/download/v0.32.2/pdks-memory-aarch64-apple-darwin-v0.32.2.tar.gz"
+    sha256 "84beca80e4c91bbb2feed5626ec7aebeaf84ad48f96b2896970714f13dc994c4"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/huskyhoochu/polydeukes/releases/download/v0.32.0/pdks-memory-x86_64-unknown-linux-musl-v0.32.0.tar.gz"
-      sha256 "509bd8ef66cf55deb10affd189bebfc3f2e2b7d7bb791e91109e3fb11d4a1a69"
+      url "https://github.com/huskyhoochu/polydeukes/releases/download/v0.32.2/pdks-memory-x86_64-unknown-linux-musl-v0.32.2.tar.gz"
+      sha256 "881c035c317a49bbb0ca5eb26ab1e7f309405c6c2259f5c7259df0bb68dccaf7"
     end
     on_arm do
-      url "https://github.com/huskyhoochu/polydeukes/releases/download/v0.32.0/pdks-memory-aarch64-unknown-linux-musl-v0.32.0.tar.gz"
-      sha256 "4d03091a91140ec679ab63762d31c86fa70da639150aa2f4c20961f949107c0f"
+      url "https://github.com/huskyhoochu/polydeukes/releases/download/v0.32.2/pdks-memory-aarch64-unknown-linux-musl-v0.32.2.tar.gz"
+      sha256 "3c80d73194ffdb29cc59451302a4410458d71ffd314eff0b23ce5d7ee8e391fb"
     end
   end
 
